@@ -1,0 +1,68 @@
+/*background*/
+body{
+  background-color:#654321;
+}
+/*Navigation bar*/
+.navbar{
+  border-radius: 15px;
+  display:flex;
+  justify-content: space-evenly;
+  padding: 10px;
+  background: #006f39;
+  
+}
+/*Text in nav*/
+nav a{
+  background: transparent;
+  text-decoration: none;
+  color: white;
+  font-family: cursive;
+}
+/*navigation bar logo*/
+.navbar img{
+  width:80px;
+  height: 20px;
+  border-radius: 20px;
+}
+/*main text*/
+strong{
+  color:white;
+  font-family: 'Lexend Deca'
+}
+/*add icon*/
+.add{
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  padding: 20px 50px 50px;
+  height: 50px;
+  width:50px;
+}
+/* button of class="add"*/
+.add button{
+  border: none;
+  outline: none;
+  color:white;
+  /*size/color of body and text of the button*/
+  width:75px;
+  height: 75px;
+  font-size: 25px;
+  border-radius: 50px;
+  background-color: #006f39;
+}
+/*animation when click*/
+.add button:hover{
+  transform:
+  translateY(-25px)
+  scale(1.2);
+  background-color: green;
+}
+/*product placement*/
+div{
+  display: block;
+  padding:10px;
+  width:325px;
+  height: 100px;
+  background-color: white;
+  border-radius: 15px;
+}
