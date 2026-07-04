@@ -1,0 +1,65 @@
+/*background*/
+body{
+  background-color: white;
+  margin: 0px;
+  background-image: url("background.png");
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-position: center;
+  height: 100vh;
+}
+h3{
+  text-align: center;
+  color: white;
+  font-size: 20px;
+}
+/*paragraph*/
+.paragraph p{
+  color:white;
+  font-family: 'Lexend Deca';
+}
+/* creators profile*/
+.info{
+   display:flex;
+  justify-content:center;
+  align-items: center;
+  background:gray;
+}
+.info img{
+  border-radius:50px;
+  width:100px;
+  height: 100px;
+}
+.pfp{
+  background: whitesmoke;
+  display: flex;
+  flex-direction: column;
+}
+.pfp strong{
+  display:flex; 
+  justify-content:  center;
+  font-family: 'Lexend Deca';
+}
+.pfp p{
+   font-family: 'Lexend Deca';
+  
+}
+span{
+  position:absolute;
+  bottom: 0;
+  left: 0;
+}
+/*back button*/
+span img{
+  position:fixed;
+  bottom: 0;
+  left: 0;
+  padding: 20px 20px 20px;
+  width:50px;
+  height:50px;
+  
+}
+
+span img:hover{
+  transform: scale(1.2);
+}

@@ -1,0 +1,61 @@
+/*background*/
+body{
+  background-color:#654321;
+}
+/*Navigation bar*/
+.navbar{
+  border-radius:15px;
+  display:flex;
+  justify-content: space-evenly;
+  padding: 10px;
+  background: #006f39;
+  
+}
+/*Text in nav*/
+nav a{
+  background: transparent;
+  text-decoration: none;
+  color: white;
+  font-family: cursive;
+}
+/*main twxt */
+
+p{
+  text-align: center;
+  font-family: 'Lexend';
+  color:white;
+}
+div{
+  display: flex;
+  justify-content: center;
+  }
+.hmstyle img{
+  height: 100px;
+  width: 100px;
+  padding: 5px 5px;
+  border-radius:10px;
+}
+div img{
+  height: 100px;
+  width: 100px;
+  padding: 5px 5px;
+  border-radius: 10px;
+}
+
+.menu img{
+  width: 350px;
+  height: 900px;
+}
+ 
+.navbar img{
+  width:80px;
+  height: 20px;
+  border-radius: 20px;
+}
+/*footer text*/
+
+footer a{
+  color:white;
+  text-decoration: none;
+  padding: 5px;
+}
